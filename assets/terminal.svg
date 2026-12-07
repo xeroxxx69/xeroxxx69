@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 315" width="100%" role="img" aria-label="XEROX Interactive Security Terminal Boot Sequence">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#05070D"/>
+    </linearGradient>
+
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#00C8FF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <clipPath id="clipCmd1">
+      <rect x="28" y="64" width="0" height="24">
+        <animate attributeName="width" from="0" to="1040" dur="0.9s" begin="0.2s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clipOut1">
+      <rect x="28" y="88" width="0" height="24">
+        <animate attributeName="width" from="0" to="1040" dur="0.8s" begin="1.1s" fill="freeze"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="clipCmd2">
+      <rect x="28" y="120" width="0" height="24">
+        <animate attributeName="width" from="0" to="1040" dur="0.9s" begin="1.9s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clipOut2">
+      <rect x="28" y="144" width="0" height="24">
+        <animate attributeName="width" from="0" to="1040" dur="0.9s" begin="2.8s" fill="freeze"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="clipCmd3">
+      <rect x="28" y="176" width="0" height="24">
+        <animate attributeName="width" from="0" to="1040" dur="0.9s" begin="3.7s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clipOut3">
+      <rect x="28" y="200" width="0" height="24">
+        <animate attributeName="width" from="0" to="1040" dur="0.9s" begin="4.6s" fill="freeze"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="clipCmd4">
+      <rect x="28" y="232" width="0" height="24">
+        <animate attributeName="width" from="0" to="1040" dur="0.9s" begin="5.5s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clipOut4">
+      <rect x="28" y="256" width="0" height="24">
+        <animate attributeName="width" from="0" to="1040" dur="0.9s" begin="6.4s" fill="freeze"/>
+      </rect>
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Terminal Glass Container -->
+  <rect x="4" y="4" width="1092" height="307" rx="12" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.5"/>
+
+  <!-- Header Bar -->
+  <path d="M4,16 Q4,4 16,4 L1084,4 Q1096,4 1096,16 L1096,44 L4,44 Z" fill="#0B1220"/>
+  <line x1="4" y1="44" x2="1096" y2="44" stroke="#00C8FF" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Window Control Dots -->
+  <circle cx="28" cy="24" r="6" fill="#FF3B5C"/>
+  <circle cx="48" cy="24" r="6" fill="#F59E0B"/>
+  <circle cx="68" cy="24" r="6" fill="#00F5A0"/>
+
+  <text x="550" y="28" text-anchor="middle" class="mono" font-size="12" fill="#94A3B8">
+    xerox@soc-command:~ — ./boot_identity.sh — 110x24
+  </text>
+  <text x="1072" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#00F5A0">● SECURE SHELL</text>
+
+  <!-- Line 1 -->
+  <g clip-path="url(#clipCmd1)" class="mono" font-size="13.5">
+    <text x="28" y="81">
+      <tspan fill="#00F5A0" font-weight="700">xerox@kali</tspan><tspan fill="#64748B">:</tspan><tspan fill="#00C8FF">~</tspan><tspan fill="#E6EDF3">$ whoami --identity</tspan>
+    </text>
+  </g>
+  <g clip-path="url(#clipOut1)" class="mono" font-size="13">
+    <text x="28" y="104" fill="#E6EDF3">
+      <tspan fill="#A855F7">→</tspan> Ankan Ghosh (<tspan fill="#00F5A0">@xeroxxx69</tspan>)  |  B.Sc. Cybersecurity Student  |  Defensive Tool Builder
+    </text>
+  </g>
+
+  <!-- Line 2 -->
+  <g clip-path="url(#clipCmd2)" class="mono" font-size="13.5">
+    <text x="28" y="137">
+      <tspan fill="#00F5A0" font-weight="700">xerox@kali</tspan><tspan fill="#64748B">:</tspan><tspan fill="#00C8FF">~</tspan><tspan fill="#E6EDF3">$ cat /etc/xerox/mission.conf</tspan>
+    </text>
+  </g>
+  <g clip-path="url(#clipOut2)" class="mono" font-size="13">
+    <text x="28" y="160" fill="#CBD5E1">
+      <tspan fill="#A855F7">→</tspan> Turning security concepts into working software: <tspan fill="#00C8FF">URL/phishing forensics</tspan>, <tspan fill="#00C8FF">MV3 header audits</tspan>, &amp; <tspan fill="#00F5A0">explainable AI</tspan>
+    </text>
+  </g>
+
+  <!-- Line 3 -->
+  <g clip-path="url(#clipCmd3)" class="mono" font-size="13.5">
+    <text x="28" y="193">
+      <tspan fill="#00F5A0" font-weight="700">xerox@kali</tspan><tspan fill="#64748B">:</tspan><tspan fill="#00C8FF">~</tspan><tspan fill="#E6EDF3">$ ./scan_arsenal.sh --public-repos</tspan>
+    </text>
+  </g>
+  <g clip-path="url(#clipOut3)" class="mono" font-size="13">
+    <text x="28" y="216" fill="#CBD5E1">
+      <tspan fill="#00F5A0">[OK]</tspan> xerox-cybersecurity-platform  •  WebSentinel (MV3)  •  UniSphere  •  Photo-In-Code  •  PHOTO-with-NAME
+    </text>
+  </g>
+
+  <!-- Line 4 -->
+  <g clip-path="url(#clipCmd4)" class="mono" font-size="13.5">
+    <text x="28" y="249">
+      <tspan fill="#00F5A0" font-weight="700">xerox@kali</tspan><tspan fill="#64748B">:</tspan><tspan fill="#00C8FF">~</tspan><tspan fill="#E6EDF3">$ tail -n 1 /var/log/academy.log</tspan>
+    </text>
+  </g>
+  <g clip-path="url(#clipOut4)" class="mono" font-size="13">
+    <text x="28" y="272" fill="#CBD5E1">
+      <tspan fill="#F59E0B">[IN PROGRESS]</tspan> Cisco CCST Cybersecurity  •  Networking  •  Linux  •  Python  •  Web Security  •  AI &amp; Security
+    </text>
+  </g>
+
+  <!-- Active Prompt + Blinking Cursor -->
+  <g class="mono" font-size="13.5">
+    <text x="28" y="297">
+      <tspan fill="#00F5A0" font-weight="700">xerox@kali</tspan><tspan fill="#64748B">:</tspan><tspan fill="#00C8FF">~</tspan><tspan fill="#E6EDF3">$ </tspan>
+    </text>
+    <rect x="142" y="284" width="9" height="16" rx="1" fill="#00F5A0">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

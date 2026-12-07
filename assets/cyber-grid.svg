@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 245" width="100%" role="img" aria-label="XEROX Cybersecurity Toolkit &amp; Defense Matrix">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B111E"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <linearGradient id="scanSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00C8FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00F5A0" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="245" rx="12" fill="#05070D"/>
+
+  <!-- Panel 1: Defensive & Web Security -->
+  <g transform="translate(12, 12)">
+    <rect width="380" height="221" rx="10" fill="url(#cardBg)" stroke="#00F5A0" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="0" y="0" width="380" height="4" rx="2" fill="#00F5A0"/>
+    <circle cx="24" cy="28" r="4.5" fill="#00F5A0">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="32" class="mono" font-size="12.5" font-weight="700" fill="#00F5A0" letter-spacing="1.2">DEFENSIVE &amp; WEB SECURITY</text>
+    <text x="360" y="32" text-anchor="end" class="mono" font-size="10" fill="#64748B">SEC-01</text>
+    <line x1="18" y1="46" x2="362" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+    <g class="sans" font-size="13" fill="#E6EDF3">
+      <text x="22" y="74"><tspan class="mono" fill="#00F5A0">[+]</tspan>  HTTP Security Header Auditing</text>
+      <text x="22" y="102"><tspan class="mono" fill="#00F5A0">[+]</tspan>  Exposed Secret &amp; Token Detection</text>
+      <text x="22" y="130"><tspan class="mono" fill="#00F5A0">[+]</tspan>  URL &amp; Phishing Forensics</text>
+      <text x="22" y="158"><tspan class="mono" fill="#00F5A0">[+]</tspan>  Mixed Content &amp; Third-Party SRI</text>
+      <text x="22" y="186"><tspan class="mono" fill="#00F5A0">[+]</tspan>  Privacy-First Local Inspection</text>
+    </g>
+    <text x="22" y="209" class="mono" font-size="10" fill="#64748B">ENGINE: PASSIVE // ZERO TELEMETRY</text>
+  </g>
+
+  <!-- Panel 2: Systems & Engineering -->
+  <g transform="translate(410, 12)">
+    <rect width="380" height="221" rx="10" fill="url(#cardBg)" stroke="#00C8FF" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="0" y="0" width="380" height="4" rx="2" fill="#00C8FF"/>
+    <circle cx="24" cy="28" r="4.5" fill="#00C8FF">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="32" class="mono" font-size="12.5" font-weight="700" fill="#00C8FF" letter-spacing="1.2">SYSTEMS &amp; FULL-STACK</text>
+    <text x="360" y="32" text-anchor="end" class="mono" font-size="10" fill="#64748B">SYS-02</text>
+    <line x1="18" y1="46" x2="362" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+    <g class="sans" font-size="13" fill="#E6EDF3">
+      <text x="22" y="74"><tspan class="mono" fill="#00C8FF">[+]</tspan>  Python • FastAPI • Pytest Suites</text>
+      <text x="22" y="102"><tspan class="mono" fill="#00C8FF">[+]</tspan>  JavaScript • TypeScript • React</text>
+      <text x="22" y="130"><tspan class="mono" fill="#00C8FF">[+]</tspan>  Linux CLI • Shell Scripting • C++</text>
+      <text x="22" y="158"><tspan class="mono" fill="#00C8FF">[+]</tspan>  Docker • PostgreSQL • Redis</text>
+      <text x="22" y="186"><tspan class="mono" fill="#00C8FF">[+]</tspan>  Chrome MV3 Extensions &amp; Canvas 2D</text>
+    </g>
+    <text x="22" y="209" class="mono" font-size="10" fill="#64748B">PIPELINE: GIT • CI/CD • PAGES</text>
+  </g>
+
+  <!-- Panel 3: AI & Threat Intelligence -->
+  <g transform="translate(808, 12)">
+    <rect width="380" height="221" rx="10" fill="url(#cardBg)" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="0" y="0" width="380" height="4" rx="2" fill="#A855F7"/>
+    <circle cx="24" cy="28" r="4.5" fill="#A855F7">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="32" class="mono" font-size="12.5" font-weight="700" fill="#A855F7" letter-spacing="1.2">AI &amp; THREAT ENGINEERING</text>
+    <text x="360" y="32" text-anchor="end" class="mono" font-size="10" fill="#64748B">OPS-03</text>
+    <line x1="18" y1="46" x2="362" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+    <g class="sans" font-size="13" fill="#E6EDF3">
+      <text x="22" y="74"><tspan class="mono" fill="#A855F7">[+]</tspan>  Deterministic + AI Fallback Triage</text>
+      <text x="22" y="102"><tspan class="mono" fill="#A855F7">[+]</tspan>  Explainable Risk Scoring Models</text>
+      <text x="22" y="130"><tspan class="mono" fill="#A855F7">[+]</tspan>  Threat Intelligence Adapters</text>
+      <text x="22" y="158"><tspan class="mono" fill="#A855F7">[+]</tspan>  Attack Surface &amp; Threat Modeling</text>
+      <text x="22" y="186"><tspan class="mono" fill="#A855F7">[+]</tspan>  Defensive Boundaries &amp; Auditing</text>
+    </g>
+
+    <!-- Animated mini waveform -->
+    <path d="M22,207 L110,207 L120,198 L128,214 L136,202 L144,207 L250,207" fill="none" stroke="#A855F7" stroke-opacity="0.7" stroke-width="1.3"/>
+    <circle cx="22" cy="207" r="2.2" fill="#00F5A0">
+      <animate attributeName="cx" from="22" to="250" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="360" y="209" text-anchor="end" class="mono" font-size="10" fill="#64748B">SIGNAL: NOMINAL</text>
+  </g>
+</svg>
