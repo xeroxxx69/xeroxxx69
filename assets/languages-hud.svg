@@ -80,5 +80,5 @@
 
   <line x1="18" y1="238" x2="562" y2="238" stroke="#1E293B" stroke-width="1"/>
   <text x="20" y="256" class="mono" font-size="10" fill="#64748B">AGGREGATED ACROSS PUBLIC NON-FORK REPOSITORIES</text>
-  <text x="560" y="256" text-anchor="end" class="mono" font-size="10" fill="#00F5A0">SYNC: 2026-12-09 10:40 UTC</text>
+  <text x="560" y="256" text-anchor="end" class="mono" font-size="10" fill="#00F5A0">SYNC: 2026-12-10 13:55 UTC</text>
 </svg>
